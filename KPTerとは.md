@@ -4,6 +4,9 @@ KPTerはKPTをベースとしたチーム・個人を振り返りよりよい未
 
 # 使い方
 <img src="https://github.com/HanaLucky/KPTer/wiki/images/S__15982626.jpg" width=200px>
+<img src="https://github.com/HanaLucky/KPTer/wiki/images/S__15982627.jpg" width=200px>
+<img src="https://github.com/HanaLucky/KPTer/wiki/images/S__15982628.jpg" width=200px>
+<img src="https://github.com/HanaLucky/KPTer/wiki/images/S__15982629.jpg" width=200px>
 
 # ph2.0以降で実現したい機能
 - Webアプリケーション
