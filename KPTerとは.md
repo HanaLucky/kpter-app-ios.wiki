@@ -1,6 +1,7 @@
 # KPTerとは
 KPTerはKPTをベースとしたチーム・個人を振り返りよりよい未来を築いていくためのコミュニケーションツールです。  
 ※Ph1.0はMVPのため、スタンドアロンでのリリースになります。
+KPTを進め方については[こちら](http://kuranuki.sonicgarden.jp/2013/05/kpt.html)を参考にしてください。
 
 # 使い方
 <img src="https://github.com/HanaLucky/KPTer/wiki/images/S__15982626.jpg" width=200px>
